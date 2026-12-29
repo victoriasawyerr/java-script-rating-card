@@ -1,0 +1,105 @@
+@import url("https://fonts.googleapis.com/css2?family=Overpass:wght@400;700&display=swap");
+
+body {
+	background-color: hsl(216, 12%, 8%);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	margin: 0;
+}
+.star {
+	background-color: #263544;
+	padding: 12px;
+	border-radius: 50%;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+.card1 {
+	background-color: hsl(213, 19%, 18%);
+	width: 300px;
+	padding: 30px;
+	border-radius: 20px;
+}
+h1 {
+	color: hsl(0, 100%, 100%);
+	font-family: "Overpass", sans-serif;
+	font-weight: 700;
+	font-size: 18px;
+}
+
+p {
+	color: hsl(217, 12%, 63%);
+	font-family: "Overpass", sans-serif;
+}
+.ratings label {
+	cursor: pointer;
+}
+
+.ratings input {
+	display: none;
+}
+
+.ratings span {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 45px;
+	height: 45px;
+	border-radius: 50%;
+	background-color: #263544;
+	color: white;
+}
+.ratings {
+	display: flex;
+	justify-content: space-between;
+}
+.ratings input:checked + span {
+	background-color: white;
+	color: black;
+}
+.ratings span:hover {
+	background-color: hsl(25, 97%, 53%);
+	color: black;
+}
+button {
+	width: 100%;
+	padding: 12px;
+	border: none;
+	border-radius: 25px;
+	background-color: hsl(25, 97%, 53%);
+	color: black;
+	font-family: "Overpass", sans-serif;
+	font-size: 14px;
+	font-weight: 700;
+	margin-top: 25px;
+	transition: 0.3s;
+}
+button:hover {
+	background-color: white;
+	color: black;
+}
+button:active {
+	transform: scale(0.97);
+	background-color: white;
+}
+@media (max-width: 480px) {
+	h1 {
+		font-size: 16px;
+	}
+}
+.card2 {
+	background-color: hsl(213, 19%, 18%);
+	width: 300px;
+	padding: 30px;
+	border-radius: 20px;
+	text-align: center;
+	
+}
+h2{
+	color: hsl(0, 100%, 100%);
+	font-family: "Overpass", sans-serif;
+	font-weight: 700;
+	font-size: 18px;
+}
